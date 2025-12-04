@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <title>{% block title %}SafeVision PPE{% endblock %}</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<header class="topbar">
+    <div class="logo">SafeVision PPE</div>
+    {% if request.state and request.state.user %}
+        <div class="user-info">
+            <span>{{ request.state.user }}</span>
+            <a href="/logout">Çıkış</a>
+        </div>
+    {% endif %}
+</header>
+<main class="content">
+    {% block content %}{% endblock %}
+</main>
+</body>
+</html>
+

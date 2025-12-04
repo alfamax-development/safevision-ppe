@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - SafeVision PPE{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Merhaba, {{ username }} 👋</h1>
+    <p>SafeVision PPE dashboard'una hoş geldin.</p>
+
+    <p>Buraya ileride:</p>
+    <ul>
+        <li>Aktif kameralar listesi</li>
+        <li>Gerçek zamanlı YOLO görüntüleri</li>
+        <li>PPE ihlal logları (MongoDB)</li>
+    </ul>
+
+    <p>Şimdilik bu sadece <strong>V1 portal iskeleti</strong>.</p>
+</div>
+{% endblock %}
+

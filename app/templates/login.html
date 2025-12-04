@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Giriş - SafeVision PPE{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>SafeVision PPE</h1>
+    <p class="subtitle">Giriş yap</p>
+
+    {% if error %}
+        <div class="alert">{{ error }}</div>
+    {% endif %}
+
+    <form method="post" action="/login" class="form">
+        <label>
+            Kullanıcı adı
+            <input type="text" name="username" value="" required />
+        </label>
+        <label>
+            Şifre
+            <input type="password" name="password" required />
+        </label>
+        <button type="submit">Giriş</button>
+    </form>
+    <p class="hint">Varsayılan: <code>admin / admin123</code> (env ile değiştirebilirsin)</p>
+</div>
+{% endblock %}
+

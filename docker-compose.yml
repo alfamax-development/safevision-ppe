@@ -1,0 +1,11 @@
+services:
+  safevision-web:
+    build: .
+    container_name: safevision-web
+    restart: unless-stopped
+    environment:
+      SAFEVISION_USER: "admin"
+      SAFEVISION_PASS: "admin123"
+      SAFEVISION_SECRET: "super-secret-key-change-this"
+    ports:
+      - "3003:3003"
